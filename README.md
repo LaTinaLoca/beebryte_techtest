@@ -5,8 +5,8 @@ This implementation fulfills the core feature (Device-to-Site assignment) and al
 3) weather integration.
 
 AI usage declaration:
-- definition of unit tests
-- integration with Structlog (logs), OpenTelemetry (traces) and Prometheus (metrics)
+- definition of unit tests,
+- integration with Structlog (logs), OpenTelemetry (traces) and Prometheus (metrics).
 
 
 ## How to run and use
